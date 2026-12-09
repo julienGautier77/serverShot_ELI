@@ -1,0 +1,4 @@
+configTir.ini
+__pycache__/
+*_avant_*.py
+.vscode/

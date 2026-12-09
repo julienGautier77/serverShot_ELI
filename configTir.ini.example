@@ -1,0 +1,8 @@
+[TIR]
+pathMain=X:/Data
+local=true
+shootNumber=1
+pub_port=5009
+sub_port=5010
+rep_port=5008
+tcpip_port=5007
